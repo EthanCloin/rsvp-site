@@ -33,6 +33,15 @@
       "image_credit": "Map data (c) OpenStreetMap contributors"
     },
     {
+      "id": "garage-drinks-dec-3",
+      "title": "Drinks at The Garage",
+      "start": "2026-12-03T19:00:00-05:00",
+      "end": "2026-12-03T23:00:00-05:00",
+      "location": "The Garage, King Street, Jacksonville",
+      "address": "2692 Post St, Jacksonville, FL 32204",
+      "description": "Casual drinks and catching up at The Garage, the old service-station bar at King and Post. No plan beyond that, so swing by whenever."
+    },
+    {
       "id": "cyclops-cove-2026",
       "title": "Cyclops Cove 4",
       "start": "2026-12-04T14:00:00-05:00",
